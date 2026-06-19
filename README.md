@@ -1,3 +1,14 @@
+## Performance
+
+| Metric | Score |
+|----------|----------|
+| Test Accuracy | 92.75% |
+| Test F1 Score | 92.68% |
+| Test Loss | 0.1768 |
+
+## Note
+
+The trained model weights are not included in this repository due to GitHub file size limitations. The repository contains the complete training, evaluation, and inference pipeline.
 # Emotion Intelligence System using BERT
 
 A transformer-based NLP application that classifies human emotions from text using a fine-tuned BERT model.
